@@ -63,7 +63,7 @@ Disk drive #9 makes HDD partition invisible @@@@ - need to be proved.
 
 _The hard disk device with does not have enough sectors crashes the system while formatting._
 _"There are 0 partitions available" - this means unsufficient size of the disk (or wrong geometry detected?)._
-**Fixed** 
+**Fixed with 68cd20c** 
 
 Crashes on BRK (in the routine setdevice), when the HDD Tool is called interactively and it was autostarted before with GEOS formated hard disk drive.
 
