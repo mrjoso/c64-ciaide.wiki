@@ -52,6 +52,11 @@ HDD_MAXBLK_FREE	= 254*256-256
 
 The driver uses IDE64 built-in external RAM. Clears whole area $1000-$7fff
 
+### Tip
+
+If you want to format the hard disk, which was already GOES formated.
+Use the tool hd-mon21.prg and clear the first sector.
+After that, the tool hddtool 64 can be used interactively again.
 
 --------------------
 ### Known issues
