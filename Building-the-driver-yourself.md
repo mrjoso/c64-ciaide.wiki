@@ -1,13 +1,14 @@
+### If you decide to build the driver yourself, here are some tips:
 GitHub shell
 
-_clone the git repository_
-_set PATH to your acme compiler_
+_clone the git repository, set PATH to your acme compiler_
 
 $ PATH=$PATH:/d/win32bin/acme0.93
 
 _enter the repository_
 
 $ cd /d/data/github/c64-ciaide/geos
+
 $ make
 
 $ cd compiled
