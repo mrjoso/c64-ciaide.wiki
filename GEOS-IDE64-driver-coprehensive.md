@@ -59,6 +59,8 @@ The driver uses IDE64 built-in external RAM. Clears whole area $1000-$7fff
 Running GEOS with HDD Tool 64 installed without IDE64 interface - crashes, because the driver tries to
 clear external RAM before identifies the presence of the IDE64 card.
 
+Boot GEOS with HDD Tool installed with IDE64 without CF - ends up with empty screen...
+
 Disk drive #9 makes HDD partition invisible @@@@ - need to be proved.
 
 _The hard disk device with does not have enough sectors crashes the system while formatting._
@@ -68,6 +70,8 @@ _"There are 0 partitions available" - this means unsufficient size of the disk (
 Crashes on BRK (in the routine setdevice), when the HDD Tool is called interactively and it was autostarted before with GEOS formated hard disk drive.
 
 With REU, GEOS does not even boot. It finishes with empty screen (crash near $0006)
+
+Hddswitch - I was unable to make it work.
 
 --------------
 In VICE
