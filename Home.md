@@ -1,2 +1,1 @@
-This is Home...
-Welcome to the c64-ciaide wiki!
+GEOS 2.0 
