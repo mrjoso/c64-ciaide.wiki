@@ -1,4 +1,4 @@
-This is original GEOS 2.0 driver for IDE64 created by YTM, fixed for IDE64 V4.x.
+This is the original GEOS 2.0 driver for IDE64 created by YTM, fixed for IDE64 V4.x.
 
 GEOS driver uses whole disk. Primary (master) IDE 0 or IDE 2.
 It depends which drive is in Setup marked as the "System drive". Be careful, there is a possibility of unintentional substitution and formatting of the second drive... (it happened to me... :)
