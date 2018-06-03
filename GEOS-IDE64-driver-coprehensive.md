@@ -70,7 +70,7 @@ Boot GEOS with HDD Tool installed with IDE64 without CF - ends up with empty scr
 
 Disk drive #9 makes HDD partition invisible @@@@ - need to be proved.
 
-_The hard disk device with does not have enough sectors crashes the system while formatting._
+_The hard disk device which does not have enough sectors crashes the system while formatting._
 _"There are 0 partitions available" - this means unsufficient size of the disk (or wrong geometry detected?)._
 **Fixed with 68cd20c** 
 
