@@ -39,6 +39,8 @@ You have to set, number od sectors: 255
 number of heads: 16
 number of cylinders: 65535    (it should be 65536, but do not try it!)
 
+![text](images/parametters_max.png)
+
 So the real maximum number of the usable GEOS partitions is 4095.
  
 To keep the formatting process quick, we recommend for a large drives to set the geometry to limit the number of GEOS partitions in reasonable amount. Formatting a hundred of partitions takes about two minutes.
