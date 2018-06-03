@@ -78,7 +78,7 @@ Crashes on BRK (in the routine setdevice), when the HDD Tool is called interacti
 
 With REU, GEOS does not even boot. It finishes with empty screen (crash near $0006)
 
-Hddswitch - I was unable to make it work.
+**Hddswitch - I was unable to make it work.**
 
 --------------
 In VICE
