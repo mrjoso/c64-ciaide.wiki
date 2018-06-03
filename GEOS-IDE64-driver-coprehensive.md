@@ -7,9 +7,7 @@ The minimum usable device size is 32MiB. 32MB disks have not enough sectors (the
 The maximum effective disk size is up to 137GB (128 GiB - 28bit LBA or CHS).
 It means 268435455 sectors => in theory 4112 partitions.
 
-You can check the available number of disk sectors by multiplying
-cylinders*sectors*heads
-
+You can check the available number of disk sectors by multiplying cylinders \* sectors \* heads
 
 2. Hard Disk installation
 The device need to be master. It is possible to install the device in first (CF) or second (IDE) slot.
@@ -44,6 +42,8 @@ number of cylinders: 65535    (it should be 65536, but do not try it!)
 So the real maximum number of the usable GEOS partitions is 4095.
  
 To keep the formatting process quick, we recommend for a large drives to set the geometry to limit the number of GEOS partitions in reasonable amount. Formatting a hundred of partitions takes about two minutes.
+
+![text](images/erase1.png)
 
 After the format, there is 16192 Kbytes free, it means 64768 sectors available for user data.
 
