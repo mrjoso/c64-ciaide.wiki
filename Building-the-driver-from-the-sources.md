@@ -19,7 +19,7 @@ DirMaster v3 - do not use!
 
 Disk->More->Mark Disk for GEOS
 
-The resulting files are corrupted - unusable!
+**The resulting files are corrupted - unusable!**
 
 According the YTM a lemon64 C1541 2.2 a 2.4 is buggy.
 In 2.2, it writes a garbage file along with the file, and the 2.4 version just writes the buggy file.
