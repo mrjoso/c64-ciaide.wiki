@@ -33,7 +33,8 @@ Z:\>mount d d:\\
 
 Z:>d:
 
-cd \win32bin\starco~1.83
+D:>cd \win32bin\starco~1.83
+
 scmain.exe
 
 Unmount:
