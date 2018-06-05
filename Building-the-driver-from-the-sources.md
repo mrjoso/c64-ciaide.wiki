@@ -29,8 +29,10 @@ Using the StarCommander is the verified and safe option
 
 DosBOX
 
-Z:\>MOUNT d d:\
-d:
+Z:\>mount d d:\\
+
+Z:>d:
+
 cd \win32bin\starco~1.83
 scmain.exe
 
