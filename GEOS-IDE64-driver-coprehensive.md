@@ -1,4 +1,4 @@
-### The technical description below contains comprehensive informations in more details than you essentially need for running the GEOS with IDE64. Hopefuly it can help for the troubleshooting or anybody, who want to experiment.
+### The technical description below contains comprehensive informations in more details than you essentially need for running the GEOS with IDE64. Hopefuly it can help for the troubleshooting for anybody, who want to experiment.
 
 
 1. Hard Disk Drive size
