@@ -63,6 +63,8 @@ After that, the tool hddtool 64 can be used interactively again.
 --------------------
 ### Known issues
 
+The boot disk need to be #8
+
 Running GEOS with HDD Tool 64 installed without IDE64 interface - crashes, because the driver tries to
 clear external RAM before identifies the presence of the IDE64 card.
 
@@ -81,8 +83,6 @@ With REU, GEOS does not even boot. It finishes with empty screen (crash near $00
 **Hddswitch - I was unable to make it work.**
 
 --------------
-In VICE
+In VICE version 2.4 and 3.1 the driver tested successfully.
 
-driver - the icons of programs are distorted after copying to hard disk drive.
-It is possible to simulate. After formatting - "setup hdd" again ... autoconfig detect wrong parameters.
 
